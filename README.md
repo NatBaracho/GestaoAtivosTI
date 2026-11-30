@@ -31,7 +31,7 @@ Construir um sistema de gestão de equipamentos de TI totalmente funcional, apli
 ---
 
 ## 📂 Estrutura do Projeto
-- `Models/Equipamento.cs` → Classe abstrata base.
+- `Models/Equipamentos.cs` → Classe abstrata base.
 - `Models/Notebook.cs` → Classe derivada para notebooks.
 - `Models/Servidor.cs` → Classe derivada para servidores.
 - `Models/AtivosRepository.cs` → Repositório que substitui o banco de dados.
@@ -44,4 +44,13 @@ Construir um sistema de gestão de equipamentos de TI totalmente funcional, apli
 ## ▶️ Como Executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/gestao-ativos-ti.git
+   git clone https://github.com/NatBaracho/GestaoAtivosTI.git
+   ```
+2. Abra `GestaoAtivosTI.slnx` no Visual Studio.
+3. Pressione `F5`.
+
+> **Login de demonstração:** usuário `admin`, senha `1234`. Está fixo no código porque é um projeto de estudo; um sistema real precisa de usuários no banco e senhas com hash.
+
+## 👤 Autor
+
+**Natã Baracho** · [LinkedIn](https://www.linkedin.com/in/nat%C3%A3-baracho-7a997934a) · [GitHub](https://github.com/NatBaracho)
